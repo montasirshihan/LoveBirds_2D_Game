@@ -1,0 +1,20 @@
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[探]Logs/
+/[探]userSettings/
+
+# Memory Dumps
+*.swp
+*.lock
+*.DS_Store
+
+# VS Code specific
+.vscode/
+.history/
+
+# Visual Studio cache
+.vs/
+DerivedData/
